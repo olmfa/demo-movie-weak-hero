@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weak Hero Class 1</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">WEAK <span>HERO</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">Про дораму</a></li>
+      <li><a href="#actors">Актори</a></li>
+      <li><a href="#gallery">Галерея</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero" id="about">
+    <div class="hero-bg"></div>
+    <div class="hero-emoji">🥊</div>
+    <div class="hero-content">
+      <p class="hero-tag">✦ k-drama 2022</p>
+      <h1>WEAK HERO<br><em>CLASS 1</em></h1>
+      <div class="hero-meta">
+        <span class="badge">8 епізодів</span>
+        <span class="badge">екшн · драма</span>
+        <span class="badge">Viki</span>
+      </div>
+      <p class="hero-desc">
+        Відмінник Юн Ши-Ун здається слабким — але вміє перемагати розумом.
+        Коли хулігани починають тероризувати школу, він вирішує діяти.
+      </p>
+      <a href="#actors" class="hero-btn">Дивитись акторів ↓</a>
+    </div>
+  </div>
+
+  <!-- АКТОРИ -->
+  <section id="actors">
+    <p class="s-label">cast</p>
+    <h2 class="s-title">Актори</h2>
+    <div class="actors">
+      <div class="actor-card">
+        <div class="actor-avatar">🧑</div>
+        <h3>Чхве Хен-Ук</h3>
+        <p>Юн Ши-Ун<br>головний герой</p>
+      </div>
+      <div class="actor-card">
+        <div class="actor-avatar">👦</div>
+        <h3>Парк Джі-Хун</h3>
+        <p>Ан Су-Хо<br>найкращий друг</p>
+      </div>
+      <div class="actor-card">
+        <div class="actor-avatar">🧒</div>
+        <h3>Хон Кьон</h3>
+        <p>Ким Йон-Джун<br>новий учень</p>
+      </div>
+      <div class="actor-card">
+        <div class="actor-avatar">😤</div>
+        <h3>Лі Ён-Чжун</h3>
+        <p>Бен Док-Де<br>головний антагоніст</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ГАЛЕРЕЯ SWIPER -->
+  <div class="swiper-section" id="gallery">
+    <p class="s-label">gallery</p>
+    <h2 class="s-title" style="margin-bottom: 1.5rem;">Сцени</h2>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          🏫
+          <div class="slide-overlay"><p>Перший день у новій школі</p></div>
+        </div>
+        <div class="swiper-slide">
+          🥊
+          <div class="slide-overlay"><p>Битва в коридорі</p></div>
+        </div>
+        <div class="swiper-slide">
+          📚
+          <div class="slide-overlay"><p>Стратегія Ши-Уна</p></div>
+        </div>
+        <div class="swiper-slide">
+          🤝
+          <div class="slide-overlay"><p>Дружба що змінює все</p></div>
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+
+  <footer>
+    фан-сайт зроблений на курсі веб-розробки <span>♥</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

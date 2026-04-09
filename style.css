@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080810;
+    color: #f0f0f0;
+    font-family: 'Noto Sans KR', sans-serif;
+    overflow-x: hidden;
+}
+
+/* ── NAV ── */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 2.5rem;
+    background: rgba(8, 8, 16, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #1e1e2e;
+}
+
+.nav-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 0.1em;
+    color: #f0f0f0;
+}
+
+.nav-logo span {
+    color: #e85d75;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #666;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #e85d75;
+}
+
+/* ── HERO ── */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 2.5rem 5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(to top, #080810 20%, transparent 70%),
+        linear-gradient(to right, rgba(8, 8, 16, 0.7) 30%, transparent 80%),
+        radial-gradient(ellipse 80% 80% at 70% 40%, #1a0a20 0%, #080810 60%);
+}
+
+.hero-emoji {
+    position: absolute;
+    top: 20%;
+    right: 10%;
+    font-size: 200px;
+    opacity: 0.06;
+    user-select: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.hero-tag {
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: #e85d75;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    animation: fadeUp 0.8s ease both;
+}
+
+.hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(50px, 9vw, 96px);
+    line-height: 1;
+    letter-spacing: 0.03em;
+    animation: fadeUp 0.8s 0.1s ease both;
+}
+
+.hero h1 em {
+    font-style: normal;
+    color: #e85d75;
+}
+
+.hero-meta {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.25rem;
+    animation: fadeUp 0.8s 0.2s ease both;
+}
+
+.badge {
+    font-size: 12px;
+    padding: 5px 14px;
+    border-radius: 20px;
+    border: 1px solid #1e1e2e;
+    color: #666;
+}
+
+.hero-desc {
+    margin-top: 1.25rem;
+    font-size: 15px;
+    color: #aaa;
+    line-height: 1.8;
+    max-width: 480px;
+    animation: fadeUp 0.8s 0.3s ease both;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 2rem;
+    background: #e85d75;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px 32px;
+    border-radius: 30px;
+    letter-spacing: 0.05em;
+    transition:
+        background 0.2s,
+        transform 0.2s;
+    animation: fadeUp 0.8s 0.4s ease both;
+}
+
+.hero-btn:hover {
+    background: #c94060;
+    transform: scale(1.04);
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ── SECTION ── */
+section {
+    padding: 5rem 2.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.s-label {
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: #e85d75;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+}
+
+.s-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(32px, 5vw, 52px);
+    margin-bottom: 2.5rem;
+}
+
+/* ── КАРТКИ АКТОРІВ ── */
+.actors {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.actor-card {
+    flex: 1;
+    min-width: 160px;
+    background: #10101c;
+    border: 1px solid #1e1e2e;
+    border-radius: 16px;
+    padding: 1.5rem 1.25rem;
+    text-align: center;
+    transition:
+        transform 0.3s,
+        border-color 0.3s,
+        box-shadow 0.3s;
+    cursor: default;
+}
+
+.actor-card:hover {
+    transform: translateY(-8px);
+    border-color: #e85d75;
+    box-shadow: 0 16px 40px rgba(232, 93, 117, 0.15);
+}
+
+.actor-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #1e1e2e;
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    border: 2px solid #1e1e2e;
+    transition: border-color 0.3s;
+}
+
+.actor-card:hover .actor-avatar {
+    border-color: #e85d75;
+}
+
+.actor-card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.actor-card p {
+    font-size: 12px;
+    color: #666;
+}
+
+/* ── SWIPER ── */
+.swiper-section {
+    padding: 0 2.5rem 5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.swiper {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.swiper-slide {
+    background: #10101c;
+    border-radius: 16px;
+    aspect-ratio: 16/9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    border: 1px solid #1e1e2e;
+    position: relative;
+    overflow: hidden;
+}
+
+.slide-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 1.5rem;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+}
+
+.slide-overlay p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+    color: #e85d75 !important;
+}
+
+.swiper-pagination-bullet-active {
+    background: #e85d75 !important;
+}
+
+/* ── FOOTER ── */
+footer {
+    border-top: 1px solid #1e1e2e;
+    padding: 2.5rem;
+    text-align: center;
+    color: #666;
+    font-size: 13px;
+}
+
+footer span {
+    color: #e85d75;
+}
